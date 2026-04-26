@@ -1,8 +1,8 @@
 namespace GraphicsExample
-    //Cambria Morgan
-    //RCET 2265 
-    //Spring 2026
-    //
+//Cambria Morgan
+//RCET 2265 
+//Spring 2026
+//https://github.com/cambriajm/Etch--O-Sketch.git
 {
     public partial class GraphicsForm : Form
     {
