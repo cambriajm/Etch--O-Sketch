@@ -28,7 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(AboutForm));
             OkButton = new Button();
+            textBox1 = new TextBox();
             SuspendLayout();
             // 
             // OkButton
@@ -41,19 +43,31 @@
             OkButton.UseVisualStyleBackColor = true;
             OkButton.Click += OkButton_Click;
             // 
-            // About
+            // textBox1
+            // 
+            textBox1.Location = new Point(41, 50);
+            textBox1.Multiline = true;
+            textBox1.Name = "textBox1";
+            textBox1.Size = new Size(511, 114);
+            textBox1.TabIndex = 1;
+            textBox1.Text = resources.GetString("textBox1.Text");
+            // 
+            // AboutForm
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(591, 274);
+            Controls.Add(textBox1);
             Controls.Add(OkButton);
-            Name = "About";
+            Name = "AboutForm";
             Text = "About";
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
 
         private Button OkButton;
+        private TextBox textBox1;
     }
 }

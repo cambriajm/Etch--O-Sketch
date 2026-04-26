@@ -117,4 +117,10 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="textBox1.Text" xml:space="preserve">
+    <value>This is an EtchOSketch! 
+Use the mouse to use the pen, middle click to change color and size. 
+The draw button will draw a sine, cosine, and tangent wave with a grid.
+ESC will clear. Enter will draw the above mentioned.</value>
+  </data>
 </root>
